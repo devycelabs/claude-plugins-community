@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "maintainer": "devycelabs",
-  "updatedAt": "2026-03-19T00:00:00Z",
+  "updatedAt": "2026-12-18T00:00:00Z",
   "plugins": [
     {
       "name": "plugin-browser",
@@ -15,6 +15,19 @@
       "verificationDue": "2026-09-19",
       "status": "active",
       "tags": ["productivity", "ui", "mcp"]
+    },
+    {
+      "name": "pitstop",
+      "displayName": "Pitstop for Claude Code",
+      "description": "Continue a Claude Code task in a fresh tmux session with a local checkpoint or a new instruction.",
+      "author": "jackpas23",
+      "repo": "jackpas23/pitstop",
+      "marketplace": "jackpas23/pitstop",
+      "addedAt": "2026-12-18",
+      "lastVerified": "2026-12-18",
+      "verificationDue": "2027-06-18",
+      "status": "active",
+      "tags": ["productivity", "ai"]
     }
   ]
 }
